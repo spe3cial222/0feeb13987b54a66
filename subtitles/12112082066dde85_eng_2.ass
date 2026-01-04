@@ -1,0 +1,402 @@
+[Script Info]
+Title: English (US)
+ScaledBorderAndShadow: yes
+Original Script: kodansha  [http://www.crunchyroll.com/user/kodansha]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: italicstop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: flashback italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: flashbacktop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,8,0020,0020,0018,0
+Style: flashbackitalicstop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: overlap,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: overlaptop,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: overlap italics,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Narration,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000050,&H00000050,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: sign_generic,Arial,20,&H00000000,&H000000FF,&H00FFFFFF,&H00000000,0,0,0,0,100,100,0,0,1,2,0,2,0010,0010,0010,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:05.12,0:00:07.18,Default,Jamie,0000,0000,0000,,My brother's medicine...
+Dialogue: 0,0:00:07.70,0:00:10.67,Default,Jamie,0000,0000,0000,,The medicine Yuke always \Narranged for him...
+Dialogue: 0,0:00:10.67,0:00:13.86,Default,Jamie,0000,0000,0000,,I never realized it was so expensive.
+Dialogue: 0,0:00:14.36,0:00:19.29,Default,Jamie,0000,0000,0000,,If I'd known, I wouldn't have kept \Nasking for more without paying him.
+Dialogue: 0,0:00:19.29,0:00:22.40,Default,Jamie,0000,0000,0000,,Honestly, I disgust myself.
+Dialogue: 0,0:00:22.40,0:00:26.03,Default,Jamie,0000,0000,0000,,And it was for someone in my \Nfamily, too. I'm so awful.
+Dialogue: 0,0:00:26.84,0:00:29.28,Default,Jamie,0000,0000,0000,,I only understood after Yuke left the party
+Dialogue: 0,0:00:29.28,0:00:34.42,Default,Jamie,0000,0000,0000,,just how hard he was always \Nworking to keep us all safe.
+Dialogue: 0,0:00:35.18,0:00:36.47,Default,Jamie,0000,0000,0000,,Too late, I know.
+Dialogue: 0,0:00:37.03,0:00:39.18,Default,Jamie,0000,0000,0000,,Oh, I really messed up.
+Dialogue: 0,0:00:39.18,0:00:41.43,Default,Jamie,0000,0000,0000,,I should have apologized to him sooner.
+Dialogue: 0,0:00:42.97,0:00:46.09,Default,Jamie,0000,0000,0000,,Yuke is a big softie \Nwhen all's said and done.
+Dialogue: 0,0:00:46.09,0:00:49.21,Default,Jamie,0000,0000,0000,,If I'd sincerely apologized, \Nhe probably would've forgiven me.
+Dialogue: 0,0:00:49.21,0:00:50.25,Default,Jamie,0000,0000,0000,,And then maybe...
+Dialogue: 0,0:00:50.25,0:00:56.16,Default,Jamie,0000,0000,0000,,Maybe he even would've \Ninvited me to join Clover.
+Dialogue: 0,0:00:56.76,0:01:00.24,Default,Jamie,0000,0000,0000,,Nah, I guess that'd be too convenient, huh?
+Dialogue: 0,0:01:00.24,0:01:02.46,Default,Jamie,0000,0000,0000,,Never mind. Forget I said that.
+Dialogue: 0,0:01:03.00,0:01:05.32,Default,Jamie,0000,0000,0000,,Yuke and the other members of Clover
+Dialogue: 0,0:01:05.32,0:01:08.74,Default,Jamie,0000,0000,0000,,always seem to enjoy themselves, \Nand they trust each other so much.
+Dialogue: 0,0:01:08.74,0:01:10.68,Default,Jamie,0000,0000,0000,,They're almost like a family.
+Dialogue: 0,0:01:11.68,0:01:14.64,Default,Jamie,0000,0000,0000,,I wonder if a future like \Nthat was ever in my cards...
+Dialogue: 0,0:01:14.64,0:01:16.06,Default,Simon,0000,0000,0000,,Jamie!
+Dialogue: 0,0:01:17.28,0:01:23.26,Default,Jamie,0000,0000,0000,,Listen. All of Thunder Pike's evil \Ndeeds are recorded on this magic gem.
+Dialogue: 0,0:01:23.26,0:01:25.83,Default,Jamie,0000,0000,0000,,I think it'll be useful to you in some way.
+Dialogue: 0,0:01:26.53,0:01:29.52,Default,Jamie,0000,0000,0000,,I really am sorry, Yuke.
+Dialogue: 0,0:01:38.11,0:01:45.08,sign_generic,Title,0000,0000,0000,,{\an8\b1\fnGeorgia\fs18\blur2\bord1.5\c&H331F18&\3c&HCBCBCB&}I Left My A-Rank Party to Help My Former \NStudents Reach the Dungeon Depths
+Dialogue: 0,0:03:00.03,0:03:06.04,sign_generic,Title,0000,0000,0000,,{\b1\c&H2B19DC&\bord1.5\3c&HF5F5F5&\fade(450,450)\fs12\an7\pos(274.403,294.345)}Episode 8:
+Dialogue: 0,0:03:00.03,0:03:06.04,sign_generic,Title,0000,0000,0000,,{\b1\c&H2B19DC&\bord1.5\3c&HF5F5F5&\fade(450,450)\fs20\an7\pos(353.714,278.584)}One Who Was Once a Friend
+Dialogue: 0,0:03:03.94,0:03:06.52,top,Silk,0000,0000,0000,,It almost sounds like she's reading her will.
+Dialogue: 0,0:03:06.52,0:03:08.41,Default,Nene,0000,0000,0000,,I guess she regretted it all.
+Dialogue: 0,0:03:08.78,0:03:09.91,Default,Yuke,0000,0000,0000,,I screwed up!
+Dialogue: 0,0:03:10.32,0:03:13.39,Default,Yuke,0000,0000,0000,,Jamie gave everything to save us,
+Dialogue: 0,0:03:13.39,0:03:15.42,Default,Yuke,0000,0000,0000,,and I left her to die.
+Dialogue: 0,0:03:15.76,0:03:17.57,Default,Rain,0000,0000,0000,,Don't blame yourself.
+Dialogue: 0,0:03:17.57,0:03:19.92,Default,Rain,0000,0000,0000,,You didn't have a choice.
+Dialogue: 0,0:03:20.61,0:03:23.54,Default,Benwood,0000,0000,0000,,I didn't want to tell you about this...
+Dialogue: 0,0:03:24.47,0:03:27.56,Default,Benwood,0000,0000,0000,,but we got a distress signal \Nstream from Achromatic Darkness.
+Dialogue: 0,0:03:30.73,0:03:32.69,Default,Jamie,0000,0000,0000,,...anyone... hear me?
+Dialogue: 0,0:03:32.69,0:03:33.67,Default,Yuke,0000,0000,0000,,It's Jamie...
+Dialogue: 0,0:03:33.67,0:03:36.40,italics,Jamie,0000,0000,0000,,Achromatic Darkness is in serious danger.
+Dialogue: 0,0:03:36.40,0:03:38.57,italics,Jamie,0000,0000,0000,,The floors have started falling apart...
+Dialogue: 0,0:03:39.16,0:03:43.95,Default,Benwood,0000,0000,0000,,That's definitely Thunder Pike's \NWitch, Jamie Osen, right?
+Dialogue: 0,0:03:44.54,0:03:47.24,Default,Benwood,0000,0000,0000,,They're arguing about whether \Nwe should send help.
+Dialogue: 0,0:03:47.24,0:03:49.45,Default,Yuke,0000,0000,0000,,Please do! No...
+Dialogue: 0,0:03:50.03,0:03:51.21,Default,Yuke,0000,0000,0000,,I'll go myself.
+Dialogue: 0,0:03:51.58,0:03:55.00,Default,Benwood,0000,0000,0000,,Whoa, now. You haven't fully recovered yet.
+Dialogue: 0,0:03:55.00,0:03:55.96,Default,Benwood,0000,0000,0000,,Don't be reckless.
+Dialogue: 0,0:03:56.56,0:03:57.85,Default,Yuke,0000,0000,0000,,Please let me go.
+Dialogue: 0,0:03:57.85,0:03:59.39,Default,Yuke,0000,0000,0000,,I left her in there.
+Dialogue: 0,0:04:00.73,0:04:01.84,Default,Yuke,0000,0000,0000,,She's a friend.
+Dialogue: 0,0:04:02.59,0:04:05.79,Default,Yuke,0000,0000,0000,,Find another Scroll of Exit for me.
+Dialogue: 0,0:04:05.79,0:04:06.75,Default,Yuke,0000,0000,0000,,I'll pay you.
+Dialogue: 0,0:04:06.75,0:04:10.21,Default,Benwood,0000,0000,0000,,I'll decide whether we send help or not.
+Dialogue: 0,0:04:14.53,0:04:16.75,Default,Yuke,0000,0000,0000,,I'll go save her myself.
+Dialogue: 0,0:04:16.75,0:04:18.00,Default,Marina,0000,0000,0000,,No, you won't!
+Dialogue: 0,0:04:18.00,0:04:20.10,Default,Marina,0000,0000,0000,,We owe Jamie our lives!
+Dialogue: 0,0:04:20.10,0:04:21.92,Default,Silk,0000,0000,0000,,I'm going, too.
+Dialogue: 0,0:04:21.92,0:04:24.39,Default,Silk,0000,0000,0000,,You'll do something reckless \Nif you go in alone.
+Dialogue: 0,0:04:24.39,0:04:26.00,Default,Nene,0000,0000,0000,,I'll go, too!
+Dialogue: 0,0:04:26.00,0:04:27.12,Default,Rain,0000,0000,0000,,And me.
+Dialogue: 0,0:04:27.45,0:04:31.85,Default,Rain,0000,0000,0000,,After they put this on me, I was \Nthe one in the most danger.
+Dialogue: 0,0:04:31.85,0:04:33.62,Default,Rain,0000,0000,0000,,So I have to go.
+Dialogue: 0,0:04:33.92,0:04:35.60,Default,Yuke,0000,0000,0000,,Rain, come here a sec.
+Dialogue: 0,0:04:35.60,0:04:37.10,Default,Rain,0000,0000,0000,,Huh? Okay...
+Dialogue: 0,0:04:40.26,0:04:45.55,Default,Yuke,0000,0000,0000,,Warped smile, chains of \Ndespair, crumbling gears...
+Dialogue: 0,0:04:46.03,0:04:47.26,Default,Yuke,0000,0000,0000,,Dispel Magic.
+Dialogue: 0,0:04:53.42,0:04:56.75,Default,Rain,0000,0000,0000,,It came off? I don't know this spell...
+Dialogue: 0,0:04:56.75,0:04:59.77,Default,Yuke,0000,0000,0000,,I think it's probably dark magic.
+Dialogue: 0,0:05:00.24,0:05:04.99,Default,Yuke,0000,0000,0000,,It seems like spells and skills I didn't \Nknow before have been forced into me.
+Dialogue: 0,0:05:05.68,0:05:07.65,Default,Rain,0000,0000,0000,,That mark...
+Dialogue: 0,0:05:07.65,0:05:10.66,Default,Yuke,0000,0000,0000,,It looks like I'm a disciple of \Nthe Pale, Immortal Ruler now.
+Dialogue: 0,0:05:10.94,0:05:12.91,Default,Yuke,0000,0000,0000,,Don't tell the church, okay?
+Dialogue: 0,0:05:12.91,0:05:14.29,Default,Rain,0000,0000,0000,,It's not funny.
+Dialogue: 0,0:05:14.64,0:05:16.62,Default,Silk,0000,0000,0000,,A-Are you going to be all right?
+Dialogue: 0,0:05:16.62,0:05:18.54,Default,Yuke,0000,0000,0000,,I'm just fine at the moment.
+Dialogue: 0,0:05:19.10,0:05:22.54,Default,Yuke,0000,0000,0000,,I guess the goddess of death took \Na liking to me, in her own way.
+Dialogue: 0,0:05:24.72,0:05:26.55,Default,Yuke,0000,0000,0000,,You've all made your stances clear.
+Dialogue: 0,0:05:26.82,0:05:29.18,Default,Yuke,0000,0000,0000,,Let's go save Jamie!
+Dialogue: 0,0:05:30.05,0:05:31.68,Default,Besio,0000,0000,0000,,Hey! Open up!
+Dialogue: 0,0:05:31.68,0:05:33.81,Default,Besio,0000,0000,0000,,I know you're back! Open up right now!
+Dialogue: 0,0:05:33.81,0:05:36.30,top,Besio,0000,0000,0000,,Hey! You hear me?!
+Dialogue: 0,0:05:34.25,0:05:35.60,Default,Silk,0000,0000,0000,,What shall we do?
+Dialogue: 0,0:05:36.30,0:05:37.81,Default,Silk,0000,0000,0000,,I suppose there's no need to ask.
+Dialogue: 0,0:05:37.05,0:05:37.81,top,Besio,0000,0000,0000,,Hey!
+Dialogue: 0,0:05:38.27,0:05:39.64,Default,Besio,0000,0000,0000,,Hey—er...
+Dialogue: 0,0:05:40.08,0:05:43.09,Default,Besio,0000,0000,0000,,For crying out loud! You should've \Nopened up right away!
+Dialogue: 0,0:05:43.09,0:05:46.82,Default,Besio,0000,0000,0000,,I'm about to be you guys' master, after all!
+Dialogue: 0,0:05:46.82,0:05:49.57,Default,Yuke,0000,0000,0000,,Sorry, but could you stay out of our house?
+Dialogue: 0,0:05:49.57,0:05:51.58,Default,Besio,0000,0000,0000,,How dare you give me that attitude?!
+Dialogue: 0,0:05:58.63,0:06:02.86,Default,Yuke,0000,0000,0000,,If you're holding out hope for Simon, \Nyou should reconsider.
+Dialogue: 0,0:06:02.86,0:06:04.09,Default,Yuke,0000,0000,0000,,He's dead.
+Dialogue: 0,0:06:04.09,0:06:07.99,Default,Besio,0000,0000,0000,,But... I'm sure he fulfilled our objective!
+Dialogue: 0,0:06:07.99,0:06:09.72,Default,Besio,0000,0000,0000,,Rain! Get out here!
+Dialogue: 0,0:06:10.02,0:06:14.14,Default,Yuke,0000,0000,0000,,I knew it. You're the sponsor \Nwith a grudge against me.
+Dialogue: 0,0:06:14.59,0:06:17.23,Default,Yuke,0000,0000,0000,,And you're the one who set him \Nup with the illegal artifact.
+Dialogue: 0,0:06:17.23,0:06:19.73,Default,Besio,0000,0000,0000,,Rain! Rain!
+Dialogue: 0,0:06:21.86,0:06:23.48,Default,Besio,0000,0000,0000,,Rain!
+Dialogue: 0,0:06:23.48,0:06:25.78,Default,Besio,0000,0000,0000,,That's it. Come over here.
+Dialogue: 0,0:06:26.24,0:06:27.74,Default,Besio,0000,0000,0000,,Rain!
+Dialogue: 0,0:06:28.78,0:06:30.24,Default,Besio,0000,0000,0000,,Hikakiborg?!
+Dialogue: 0,0:06:31.53,0:06:32.93,Default,Yuke,0000,0000,0000,,R-Rain?
+Dialogue: 0,0:06:32.93,0:06:34.12,Default,Silk,0000,0000,0000,,Serves him right.
+Dialogue: 0,0:06:36.20,0:06:38.35,Default,Yuke,0000,0000,0000,,He's an important witness.
+Dialogue: 0,0:06:38.35,0:06:41.13,Default,Yuke,0000,0000,0000,,Killing him would cause a lot of trouble.
+Dialogue: 0,0:06:41.44,0:06:44.81,Default,Rain,0000,0000,0000,,I'll stop, then. I don't want \Nto make trouble for you.
+Dialogue: 0,0:06:47.46,0:06:49.96,Default,Besio,0000,0000,0000,,Wh-What did I do to—
+Dialogue: 0,0:06:50.99,0:06:54.78,Default,Rain,0000,0000,0000,,You had them put this \Nthing on me, didn't you?
+Dialogue: 0,0:06:54.78,0:06:56.14,Default,Besides,0000,0000,0000,,Th-That's...
+Dialogue: 0,0:06:56.45,0:06:57.45,Default,Rain,0000,0000,0000,,You can have it.
+Dialogue: 0,0:07:01.28,0:07:03.33,Default,Rain,0000,0000,0000,,Know that the next time I see you,
+Dialogue: 0,0:07:03.33,0:07:06.65,Default,Rain,0000,0000,0000,,you're going to die the worst \Ndeath you can imagine.
+Dialogue: 0,0:07:06.65,0:07:08.86,Default,Besio,0000,0000,0000,,I-I...
+Dialogue: 0,0:07:08.86,0:07:12.41,Default,Besio,0000,0000,0000,,Rain! I just... want you to...
+Dialogue: 0,0:07:12.72,0:07:15.02,Default,Rain,0000,0000,0000,,Don't speak to me like we're friends.
+Dialogue: 0,0:07:17.78,0:07:20.87,Default,Rain,0000,0000,0000,,I belong to Yuke now.
+Dialogue: 0,0:07:23.08,0:07:26.48,Default,Besio,0000,0000,0000,,N-No... You're lying!
+Dialogue: 0,0:07:26.48,0:07:29.21,Default,Yuke,0000,0000,0000,,Let me give you one more little treat.
+Dialogue: 0,0:07:29.56,0:07:33.18,Default,Yuke,0000,0000,0000,,Cursed princess, cast a \Nshadow over his heart.
+Dialogue: 0,0:07:33.70,0:07:37.49,Default,Yuke,0000,0000,0000,,Pour boiling oil into the blood \Nof any who violate the precepts.
+Dialogue: 0,0:07:40.25,0:07:44.73,Default,Yuke,0000,0000,0000,,I made it so your blood will boil and \Nyou'll die if you come near Rain.
+Dialogue: 0,0:07:45.27,0:07:46.14,Default,Yuke,0000,0000,0000,,So...
+Dialogue: 0,0:07:47.28,0:07:48.98,Default,Yuke,0000,0000,0000,,You'd best watch yourself.
+Dialogue: 0,0:07:50.95,0:07:55.31,Default,Yuke,0000,0000,0000,,Marina, Nene, could you guys hand \Nhim over to the royal examiner?
+Dialogue: 0,0:07:55.31,0:07:56.40,Default,Marina,0000,0000,0000,,With pleasure!
+Dialogue: 0,0:07:56.40,0:07:57.74,Default,Nene,0000,0000,0000,,We're on it!
+Dialogue: 0,0:08:00.02,0:08:02.87,Default,Silk,0000,0000,0000,,All of our weapons and armor are ready.
+Dialogue: 0,0:08:03.15,0:08:05.46,Default,Nene,0000,0000,0000,,I got all the medicinal stuff!
+Dialogue: 0,0:08:05.46,0:08:07.06,Default,Rain,0000,0000,0000,,We're good on food, too.
+Dialogue: 0,0:08:07.06,0:08:08.88,Default,Marina,0000,0000,0000,,We could leave right now!
+Dialogue: 0,0:08:09.37,0:08:13.43,Default,Yuke,0000,0000,0000,,No, we don't have the Scroll of Exit yet.\N That's the most important thing.
+Dialogue: 0,0:08:13.43,0:08:15.91,Default,Marina,0000,0000,0000,,You think the guild master \Nhasn't found one yet?
+Dialogue: 0,0:08:15.91,0:08:17.51,Default,Yuke,0000,0000,0000,,They're pretty rare.
+Dialogue: 0,0:08:19.66,0:08:21.86,Default,Lucent,0000,0000,0000,,I am Lucent of Scordia.
+Dialogue: 0,0:08:21.86,0:08:23.77,Default,Lucent,0000,0000,0000,,Is Yuke Feldio in there?
+Dialogue: 0,0:08:24.24,0:08:25.50,Default,Yuke,0000,0000,0000,,Lucent?
+Dialogue: 0,0:08:26.90,0:08:28.90,sign_generic,Text,0000,0000,0000,,{\b1\bord1.5\fade(350,1)\fs25\an7\3c&HE8E8E8&\pos(202.335,221.939)}Leader of Scordia \NLucent
+Dialogue: 0,0:08:29.36,0:08:33.90,Default,Lucent,0000,0000,0000,,This is the first time we've \Nmet in person, Yuke Feldio.
+Dialogue: 0,0:08:34.40,0:08:36.41,Default,Lucent,0000,0000,0000,,I heard you were looking for this.
+Dialogue: 0,0:08:36.81,0:08:38.66,Default,Yuke,0000,0000,0000,,A Scroll of Exit...
+Dialogue: 0,0:08:38.66,0:08:42.23,Default,Lucent,0000,0000,0000,,Do you intend to go into \NAchromatic Darkness again?
+Dialogue: 0,0:08:42.23,0:08:43.54,Default,Yuke,0000,0000,0000,,I do.
+Dialogue: 0,0:08:43.85,0:08:47.79,Default,Lucent,0000,0000,0000,,Then I ask you: Why are you \Ngoing into Achromatic Darkness?
+Dialogue: 0,0:08:48.34,0:08:50.05,Default,Yuke,0000,0000,0000,,To save a friend.
+Dialogue: 0,0:08:50.75,0:08:53.26,Default,Yuke,0000,0000,0000,,She saved our lives.
+Dialogue: 0,0:08:54.09,0:08:56.05,Default,Yuke,0000,0000,0000,,I have to go to her.
+Dialogue: 0,0:08:58.67,0:08:59.83,Default,Lucent,0000,0000,0000,,Good. Then go.
+Dialogue: 0,0:09:00.24,0:09:01.46,Default,Yuke,0000,0000,0000,,Um...
+Dialogue: 0,0:09:01.46,0:09:05.94,Default,Lucent,0000,0000,0000,,You understand what's most important \Nto an adventurer. That's enough.
+Dialogue: 0,0:09:06.32,0:09:08.57,Default,Lucent,0000,0000,0000,,If you're going to get her back, get to it.
+Dialogue: 0,0:09:10.07,0:09:11.44,Default,Yuke,0000,0000,0000,,Thank you!
+Dialogue: 0,0:09:13.36,0:09:15.58,Default,Nene,0000,0000,0000,,I've heard that when \NLucent was starting out,
+Dialogue: 0,0:09:15.58,0:09:19.38,Default,Nene,0000,0000,0000,,half of his party was \Nwiped out in a dungeon.
+Dialogue: 0,0:09:19.38,0:09:21.45,Default,Yuke,0000,0000,0000,,Oh. So that's why...
+Dialogue: 0,0:09:22.31,0:09:25.02,Default,Yuke,0000,0000,0000,,We might still make it in time.
+Dialogue: 0,0:09:28.73,0:09:31.21,Default,Benwood,0000,0000,0000,,It's been decided that Achromatic \NDarkness will be sealed.
+Dialogue: 0,0:09:31.60,0:09:36.78,Default,Benwood,0000,0000,0000,,If you try to force your way in, \Nmy position will demand that I punish you.
+Dialogue: 0,0:09:37.26,0:09:38.64,Default,Benwood,0000,0000,0000,,You still intend to go?
+Dialogue: 0,0:09:38.64,0:09:40.96,Default,Yuke,0000,0000,0000,,Of course. If I back out now,
+Dialogue: 0,0:09:40.96,0:09:42.97,Default,Yuke,0000,0000,0000,,I don't deserve to be an adventurer.
+Dialogue: 0,0:09:43.35,0:09:46.06,Default,Mamar,0000,0000,0000,,You're every bit as stubborn as Saga.
+Dialogue: 0,0:09:47.09,0:09:51.57,Default,Benwood,0000,0000,0000,,But do you think you'll \Nbe able to locate Jamie?
+Dialogue: 0,0:09:51.57,0:09:53.58,Default,Yuke,0000,0000,0000,,I think it'll work out.
+Dialogue: 0,0:09:53.58,0:09:56.61,Default,Yuke,0000,0000,0000,,I put together all we've learned \Nabout Achromatic Darkness,
+Dialogue: 0,0:09:57.62,0:10:02.38,Default,Yuke,0000,0000,0000,,and it's a dungeon that leads to \Ncompletely different places—
+Dialogue: 0,0:10:02.38,0:10:05.62,Default,Yuke,0000,0000,0000,,in other words, different worlds—\Nfrom common areas like stairways.
+Dialogue: 0,0:10:05.62,0:10:07.50,Default,Mamar,0000,0000,0000,,That's your interpretation?
+Dialogue: 0,0:10:07.95,0:10:13.75,Default,Yuke,0000,0000,0000,,And I think where we end up is determined \Nby the adventurer's own subconscious.
+Dialogue: 0,0:10:14.39,0:10:16.97,Default,Yuke,0000,0000,0000,,When the two of you went \Ninto Achromatic Darkness,
+Dialogue: 0,0:10:16.97,0:10:22.76,Default,Yuke,0000,0000,0000,,you thought of it as the most difficult \Ndungeon—the deepest place there is.
+Dialogue: 0,0:10:23.15,0:10:24.26,Default,Mamar,0000,0000,0000,,That's true.
+Dialogue: 0,0:10:24.67,0:10:27.02,Default,Mamar,0000,0000,0000,,And you think the dungeon responded to that?
+Dialogue: 0,0:10:27.32,0:10:30.90,Default,Benwood,0000,0000,0000,,I see. So that's why, when you went \Nin looking for abnormalities,
+Dialogue: 0,0:10:31.10,0:10:35.36,Default,Benwood,0000,0000,0000,,you immediately wound up in the most \Nabnormal place of all, the Grey Field.
+Dialogue: 0,0:10:36.00,0:10:38.07,Default,Yuke,0000,0000,0000,,We'll take advantage of that
+Dialogue: 0,0:10:38.07,0:10:41.71,Default,Yuke,0000,0000,0000,,and get the dungeon to take us \Nstraight to where Jamie is.
+Dialogue: 0,0:10:41.71,0:10:45.14,Default,Yuke,0000,0000,0000,,We'll all go in with unwavering \Nintentions of saving Jamie.
+Dialogue: 0,0:10:47.23,0:10:48.54,Default,Benwood,0000,0000,0000,,All right.
+Dialogue: 0,0:10:50.56,0:10:54.42,Default,Benwood,0000,0000,0000,,Be careful. I'll have a \Nrescue team on standby.
+Dialogue: 0,0:10:54.82,0:10:58.05,Default,Yuke,0000,0000,0000,,Get some booze and snacks ready \Nfor a celebratory toast, too.
+Dialogue: 0,0:10:58.32,0:10:59.55,Default,Benwood,0000,0000,0000,,Leave it all to me.
+Dialogue: 0,0:11:00.34,0:11:01.55,Default,Yuke,0000,0000,0000,,Okay, ready to go?
+Dialogue: 0,0:11:03.44,0:11:05.15,Default,Yuke,0000,0000,0000,,Let's have fun, but be careful!
+Dialogue: 0,0:11:06.06,0:11:09.06,sign_generic,Text,0000,0000,0000,,{\b1\bord1.5\fade(350,1)\fs25\an8\3c&HE8E8E8&\pos(320,254.522)}Hecteyes
+Dialogue: 0,0:11:09.06,0:11:10.98,Default,Marina,0000,0000,0000,,Ready... Go!
+Dialogue: 0,0:11:12.01,0:11:13.42,Default,Yuke,0000,0000,0000,,Critical Weapon!
+Dialogue: 0,0:11:13.42,0:11:14.72,Default,Yuke,0000,0000,0000,,Enchant Saint!
+Dialogue: 0,0:11:14.72,0:11:16.19,Default,Yuke,0000,0000,0000,,Flame Scratch!
+Dialogue: 0,0:11:16.44,0:11:18.44,sign_generic,Text,0000,0000,0000,,{\b1\bord0\shad1\c&HEEFF29&\bord1\fade(300,1)\3c&H8F8E63&\4c&H8F8E63&\pos(505.253,250.323)}Critical \NWeapon
+Dialogue: 0,0:11:17.57,0:11:18.44,sign_generic,Text,0000,0000,0000,,{\b1\bord0\shad1\c&HEEFF29&\bord1\fade(300,1)\3c&H8F8E63&\4c&H8F8E63&\frz15.11\pos(168.955,268.601)}Enchant \NSaint
+Dialogue: 0,0:11:17.94,0:11:18.44,sign_generic,Text,0000,0000,0000,,{\b1\bord0\shad1\c&H15FFF2&\bord1\fade(300,1)\3c&H588C91&\4c&H588C91&\pos(327.961,306.747)}Flame Scratch
+Dialogue: 0,0:11:18.69,0:11:19.94,Default,Marina,0000,0000,0000,,Magic Blade!
+Dialogue: 0,0:11:27.54,0:11:30.13,Default,Rain,0000,0000,0000,,Earth, cast stones upon the sinners!
+Dialogue: 0,0:11:30.13,0:11:31.54,Default,Rain,0000,0000,0000,,Stone Bullet!
+Dialogue: 0,0:11:33.67,0:11:35.42,Default,Silk,0000,0000,0000,,Mr. Feldio, finish them off!
+Dialogue: 0,0:11:35.72,0:11:36.55,Default,Yuke,0000,0000,0000,,I'm on it!
+Dialogue: 0,0:11:46.11,0:11:47.86,Default,Yuke,0000,0000,0000,,Okay, let's keep moving.
+Dialogue: 0,0:11:53.50,0:11:58.07,italics,Yuke,0000,0000,0000,,Please, skip us to where Jamie is.
+Dialogue: 0,0:11:58.81,0:11:59.82,Default,Nene,0000,0000,0000,,I see something!
+Dialogue: 0,0:12:00.15,0:12:03.16,Default,Marina,0000,0000,0000,,Please don't let it be the Grey Field again!
+Dialogue: 0,0:12:05.11,0:12:07.83,Default,Yuke,0000,0000,0000,,Looks like the skip was successful.
+Dialogue: 0,0:12:08.44,0:12:10.33,Default,Rain,0000,0000,0000,,This place looks scary.
+Dialogue: 0,0:12:10.33,0:12:14.46,Default,Marina,0000,0000,0000,,It's all broken up, but... \Nit's Finis, right?
+Dialogue: 0,0:12:14.88,0:12:17.46,Default,Silk,0000,0000,0000,,Let's find Jamie quickly and get out.
+Dialogue: 0,0:12:19.14,0:12:20.96,Default,Nene,0000,0000,0000,,A blood trail...
+Dialogue: 0,0:12:21.61,0:12:23.22,Default,Nene,0000,0000,0000,,It leads that way.
+Dialogue: 0,0:12:23.80,0:12:25.62,Default,Yuke,0000,0000,0000,,I know where Jamie went!
+Dialogue: 0,0:12:25.62,0:12:26.72,Default,Silk,0000,0000,0000,,Where is she?
+Dialogue: 0,0:12:28.74,0:12:30.35,Default,Yuke,0000,0000,0000,,She headed for the house \Nwhere her brother is!
+Dialogue: 0,0:12:31.26,0:12:32.21,Default,Yuke,0000,0000,0000,,Jamie!
+Dialogue: 0,0:12:35.01,0:12:36.61,Default,Yuke,0000,0000,0000,,It's that apartment!
+Dialogue: 0,0:12:38.06,0:12:38.92,Default,Yuke,0000,0000,0000,,Jamie!
+Dialogue: 0,0:12:39.72,0:12:41.11,Default,Simon,0000,0000,0000,,Hey, Yuke.
+Dialogue: 0,0:12:42.11,0:12:45.61,Default,Simon,0000,0000,0000,,You saved me a lot of trouble \Nby coming to me yourself.
+Dialogue: 0,0:12:46.87,0:12:49.92,Default,Yuke,0000,0000,0000,,Simon! Why are you...?
+Dialogue: 0,0:12:49.92,0:12:53.37,Default,Simon,0000,0000,0000,,Who knows? Does it even matter?
+Dialogue: 0,0:12:53.63,0:12:55.87,Default,Yuke,0000,0000,0000,,No... You should be dead!
+Dialogue: 0,0:12:56.63,0:12:59.63,Default,Silk,0000,0000,0000,,That thing is not of this world.
+Dialogue: 0,0:13:00.08,0:13:02.13,Default,Silk,0000,0000,0000,,It's just like the Shadow Stalker!
+Dialogue: 0,0:13:04.35,0:13:05.59,Default,Yuke,0000,0000,0000,,So that's it.
+Dialogue: 0,0:13:05.59,0:13:06.72,Default,Marina,0000,0000,0000,,Yuke?
+Dialogue: 0,0:13:06.72,0:13:10.16,Default,Yuke,0000,0000,0000,,Among the artifacts Besio offered up
+Dialogue: 0,0:13:10.16,0:13:13.00,Default,Yuke,0000,0000,0000,,were several dangerous ones \Nthat could've done this.
+Dialogue: 0,0:13:13.00,0:13:16.14,Default,Rain,0000,0000,0000,,He turned himself undead \Nso he could stay alive?
+Dialogue: 0,0:13:18.02,0:13:20.77,Default,Simon,0000,0000,0000,,Now, it's time for you to repent.
+Dialogue: 0,0:13:20.77,0:13:23.53,Default,Simon,0000,0000,0000,,Yuke! Apologize with your death!
+Dialogue: 0,0:13:26.39,0:13:27.35,Default,Yuke,0000,0000,0000,,Marina!
+Dialogue: 0,0:13:27.35,0:13:29.16,Default,Yuke,0000,0000,0000,,Physical Enchant!
+Dialogue: 0,0:13:29.16,0:13:31.03,sign_generic,Text,0000,0000,0000,,{\b1\bord0\shad1\c&H15FFF2&\bord1\fade(300,1)\3c&H588C91&\4c&H588C91&\pos(144.309,333.767)\frz13.51}Enhanced \NStamina
+Dialogue: 0,0:13:29.16,0:13:31.03,sign_generic,Text,0000,0000,0000,,{\b1\bord0\c&HFFFF42&\bord1\fade(300,1)\3c&HBE8F26&\shad1\4c&HBE8F26&\pos(335.051,332.359)}Enhanced Leg Strength
+Dialogue: 0,0:13:29.16,0:13:31.03,sign_generic,Text,0000,0000,0000,,{\b1\bord0\c&H8F00E1&\bord1\fade(300,1)\shad1\3c&H874D7E&\4c&H874D7E&\fs15\pos(565.265,274.852)}Enhanced\N Arm Strength
+Dialogue: 0,0:13:32.54,0:13:34.62,Default,Simon,0000,0000,0000,,Stay out of my way!
+Dialogue: 0,0:13:43.83,0:13:46.05,Default,Simon,0000,0000,0000,,That... hurts!
+Dialogue: 0,0:13:48.96,0:13:50.20,Default,Silk,0000,0000,0000,,He's...
+Dialogue: 0,0:13:50.20,0:13:51.30,Default,Rain,0000,0000,0000,,His arm...
+Dialogue: 0,0:13:51.30,0:13:54.31,Default,Simon,0000,0000,0000,,I'm immortal now, you see.
+Dialogue: 0,0:13:54.75,0:13:57.58,Default,Simon,0000,0000,0000,,Lucky you, Yuke. It's so unfair.
+Dialogue: 0,0:13:57.58,0:14:01.57,Default,Simon,0000,0000,0000,,Why do all the ladies fawn over you?
+Dialogue: 0,0:14:01.57,0:14:05.07,Default,Simon,0000,0000,0000,,I'm so jealous. I envy you!
+Dialogue: 0,0:14:05.61,0:14:07.57,Default,Simon,0000,0000,0000,,Which is why, Yuke...
+Dialogue: 0,0:14:07.57,0:14:11.11,Default,Simon,0000,0000,0000,,I want to take everything from \Nyou and trample you under my heel.
+Dialogue: 0,0:14:11.11,0:14:12.45,Default,Simon,0000,0000,0000,,That's fine, right?
+Dialogue: 0,0:14:12.45,0:14:15.75,Default,Simon,0000,0000,0000,,Right, Yuke?!
+Dialogue: 0,0:14:16.27,0:14:17.18,Default,Yuke,0000,0000,0000,,Check!
+Dialogue: 0,0:14:17.18,0:14:18.67,Default,Yuke,0000,0000,0000,,Scroll of Light Shield!
+Dialogue: 0,0:14:22.17,0:14:25.51,Default,Yuke,0000,0000,0000,,Simon... Simon is no longer human.
+Dialogue: 0,0:14:25.93,0:14:29.01,Default,Yuke,0000,0000,0000,,I have to strike this thing \Ndown and rescue Jamie!
+Dialogue: 0,0:14:31.76,0:14:33.18,Default,Yuke,0000,0000,0000,,Snare!
+Dialogue: 0,0:14:35.92,0:14:38.86,Default,Rain,0000,0000,0000,,Earth, pierce the enemy \Nwith your stone fangs!
+Dialogue: 0,0:14:38.86,0:14:40.48,Default,Rain,0000,0000,0000,,Rock Break!
+Dialogue: 0,0:14:38.86,0:14:40.48,top,Silk,0000,0000,0000,,Dryads!
+Dialogue: 0,0:14:41.61,0:14:42.94,Default,Simon,0000,0000,0000,,This will not—
+Dialogue: 0,0:14:45.86,0:14:47.74,Default,Simon,0000,0000,0000,,Yuke!
+Dialogue: 0,0:14:47.74,0:14:49.70,Default,Yuke,0000,0000,0000,,Simon!
+Dialogue: 0,0:14:53.78,0:14:57.45,Default,Simon,0000,0000,0000,,You're wasting you're time! \NI've reached the highest heights!
+Dialogue: 0,0:14:58.16,0:15:01.17,Default,Simon,0000,0000,0000,,With this immortal body, \Nno one can defeat me.
+Dialogue: 0,0:15:01.17,0:15:02.83,Default,Simon,0000,0000,0000,,I fear no one!
+Dialogue: 0,0:15:02.83,0:15:03.84,Default,Yuke,0000,0000,0000,,Simon!
+Dialogue: 0,0:15:03.84,0:15:07.59,Default,Simon,0000,0000,0000,,Yuke, mark my words! I am going \Nto kill you and your friends!
+Dialogue: 0,0:15:07.59,0:15:11.09,Default,Simon,0000,0000,0000,,I will see that you pay \Nfor leaving me to die!
+Dialogue: 0,0:15:11.09,0:15:13.47,Default,Yuke,0000,0000,0000,,Simon, you...
+Dialogue: 0,0:15:18.43,0:15:19.85,Default,Yuke,0000,0000,0000,,Scent of decaying roses...
+Dialogue: 0,0:15:20.32,0:15:24.36,Default,Yuke,0000,0000,0000,,Sea that swallows the \Nsun as the black dog howls...
+Dialogue: 0,0:15:22.35,0:15:24.36,top,Simon,0000,0000,0000,,Nothing you try will do any good!
+Dialogue: 0,0:15:24.36,0:15:28.61,Default,Yuke,0000,0000,0000,,With the mingling of black and white,\N souls vanish into chaos!
+Dialogue: 0,0:15:29.35,0:15:31.61,Default,Yuke,0000,0000,0000,,Take this! Grade 5 Magic...
+Dialogue: 0,0:15:33.11,0:15:35.87,Default,Yuke,0000,0000,0000,,Prismatic Missile!
+Dialogue: 0,0:15:41.45,0:15:44.42,Default,Simon,0000,0000,0000,,What did I tell you? I won't die.
+Dialogue: 0,0:15:44.77,0:15:47.67,Default,Yuke,0000,0000,0000,,Then get a good taste of it \Nwith your immortal body.
+Dialogue: 0,0:15:54.23,0:15:57.43,Default,Simon,0000,0000,0000,,What is this?! It hurts!
+Dialogue: 0,0:15:57.93,0:15:59.56,Default,Marina,0000,0000,0000,,You're not going to finish him?
+Dialogue: 0,0:16:00.16,0:16:03.14,Default,Yuke,0000,0000,0000,,If he could die, he'd be dead by now.
+Dialogue: 0,0:16:03.14,0:16:04.56,Default,Simon,0000,0000,0000,,What did you do to me?!
+Dialogue: 0,0:16:04.56,0:16:08.42,Default,Yuke,0000,0000,0000,,Theoretically, that spell remains \Nactive until the target dies.
+Dialogue: 0,0:16:08.42,0:16:12.57,Default,Yuke,0000,0000,0000,,I used the power of Persephone's \Ncurse to modify Prismatic Missile.
+Dialogue: 0,0:16:13.17,0:16:16.45,Default,Simon,0000,0000,0000,,Yuke! Aren't we friends?
+Dialogue: 0,0:16:16.76,0:16:19.45,Default,Simon,0000,0000,0000,,Yuke! Yuke!
+Dialogue: 0,0:16:26.38,0:16:27.64,Default,Yuke,0000,0000,0000,,How is she, Rain?
+Dialogue: 0,0:16:28.84,0:16:31.14,Default,Rain,0000,0000,0000,,Her wound is deep.
+Dialogue: 0,0:16:31.14,0:16:32.39,Default,Jamie,0000,0000,0000,,Yuke...
+Dialogue: 0,0:16:33.31,0:16:34.09,Default,Yuke,0000,0000,0000,,Jamie!
+Dialogue: 0,0:16:36.36,0:16:37.60,Default,Jamie,0000,0000,0000,,Yuke, it's you.
+Dialogue: 0,0:16:38.16,0:16:39.51,Default,Yuke,0000,0000,0000,,Any healing potions left?
+Dialogue: 0,0:16:39.51,0:16:41.85,Default,Rain,0000,0000,0000,,Yes, but...
+Dialogue: 0,0:16:44.18,0:16:46.10,Default,Yuke,0000,0000,0000,,The wound isn't closing.
+Dialogue: 0,0:16:46.56,0:16:49.11,Default,Jamie,0000,0000,0000,,The result of Simon's Magic Blade.
+Dialogue: 0,0:16:49.65,0:16:52.18,Default,Jamie,0000,0000,0000,,I'm... done for.
+Dialogue: 0,0:16:52.18,0:16:53.29,Default,Yuke,0000,0000,0000,,No, you're not!
+Dialogue: 0,0:16:54.78,0:17:00.73,italics,Yuke,0000,0000,0000,,I don't even know if this mark \NPersephone put on me is magic or not.
+Dialogue: 0,0:17:01.33,0:17:02.62,italics,Yuke,0000,0000,0000,,But with this...
+Dialogue: 0,0:17:03.10,0:17:04.44,Default,Yuke,0000,0000,0000,,Dispel Magic.
+Dialogue: 0,0:17:08.00,0:17:10.50,Default,Rain,0000,0000,0000,,The spell is working...
+Dialogue: 0,0:17:13.87,0:17:15.22,Default,Jamie,0000,0000,0000,,Yuke...
+Dialogue: 0,0:17:18.79,0:17:20.08,Default,Yuke,0000,0000,0000,,Jamie!
+Dialogue: 0,0:17:20.08,0:17:22.16,Default,Rain,0000,0000,0000,,I think she'll be okay now.
+Dialogue: 0,0:17:29.88,0:17:31.61,Default,Yuke,0000,0000,0000,,Okay. Let's go back.
+Dialogue: 0,0:17:32.26,0:17:34.11,Default,Nene,0000,0000,0000,,We should probably hurry.
+Dialogue: 0,0:17:53.86,0:17:58.07,Default,Marina,0000,0000,0000,,He's going to be stuck here \Nsuffering forever, isn't he?
+Dialogue: 0,0:17:59.31,0:18:01.28,Default,Yuke,0000,0000,0000,,I made sure of it.
+Dialogue: 0,0:18:03.65,0:18:05.02,Default,Yuke,0000,0000,0000,,And...
+Dialogue: 0,0:18:07.41,0:18:10.02,Default,Yuke,0000,0000,0000,,And now I'm going to leave him behind.
+Dialogue: 0,0:18:11.56,0:18:13.40,Default,Yuke,0000,0000,0000,,Check! Scroll of Exit!
+Dialogue: 0,0:18:16.61,0:18:20.28,Default,Yuke,0000,0000,0000,,Goodbye, creature that was once Simon.
+Dialogue: 0,0:18:21.23,0:18:25.41,Default,Yuke,0000,0000,0000,,Goodbye to one who was once my friend.
+Dialogue: 0,0:18:27.41,0:18:30.17,sign_generic,Text,0000,0000,0000,,{\b1\bord1.5\fade(350,1)\fs18\an8\3c&HE8E8E8&\pos(320,272.8)}One Week Later
+Dialogue: 0,0:18:29.26,0:18:30.17,top,Benwood,0000,0000,0000,,Yuke.
+Dialogue: 0,0:18:30.49,0:18:34.59,Default,Benwood,0000,0000,0000,,I'm sorry, but I have to punish Clover.
+Dialogue: 0,0:18:34.59,0:18:37.92,Default,Yuke,0000,0000,0000,,Of course. We entered a dungeon \Nthat was to be sealed.
+Dialogue: 0,0:18:38.22,0:18:40.56,Default,Benwood,0000,0000,0000,,Clover's score will be reduced,
+Dialogue: 0,0:18:40.56,0:18:42.68,Default,Benwood,0000,0000,0000,,and you're forbidden from \Nparty activity for a month.
+Dialogue: 0,0:18:42.96,0:18:43.93,Default,Yuke,0000,0000,0000,,That's all?
+Dialogue: 0,0:18:43.93,0:18:49.33,Default,Benwood,0000,0000,0000,,In addition, my pay will be reduced for \Nthree months for my lack of oversight.
+Dialogue: 0,0:18:49.33,0:18:50.44,Default,Benwood,0000,0000,0000,,And...
+Dialogue: 0,0:18:51.21,0:18:54.42,Default,Benwood,0000,0000,0000,,Jamie Osen, formerly of Thunder Pike.
+Dialogue: 0,0:18:54.42,0:18:55.61,Default,Yuke,0000,0000,0000,,Yes?
+Dialogue: 0,0:18:55.91,0:18:58.71,Default,Benwood,0000,0000,0000,,You are stripped of your \Nqualification to be an adventurer
+Dialogue: 0,0:18:58.71,0:19:01.36,Default,Benwood,0000,0000,0000,,and banned from re-registering for one year.
+Dialogue: 0,0:19:01.76,0:19:03.87,Default,Jamie,0000,0000,0000,,And... that's all?
+Dialogue: 0,0:19:04.12,0:19:04.99,Default,Benwood,0000,0000,0000,,Yes.
+Dialogue: 0,0:19:04.99,0:19:08.25,Default,Jamie,0000,0000,0000,,But I was a member of Thunder Pike.
+Dialogue: 0,0:19:08.79,0:19:11.12,Default,Jamie,0000,0000,0000,,I thought I'd be exiled from the kingdom.
+Dialogue: 0,0:19:11.12,0:19:15.49,Default,Mamar,0000,0000,0000,,You provided proof of Thunder \NPike's illegal activities,
+Dialogue: 0,0:19:15.49,0:19:18.65,Default,Mamar,0000,0000,0000,,and it was confirmed that you didn't \Nmake any discriminatory statements.
+Dialogue: 0,0:19:18.65,0:19:20.01,Default,Benwood,0000,0000,0000,,So there you have it.
+Dialogue: 0,0:19:21.62,0:19:23.09,Default,Jamie,0000,0000,0000,,Thank you!
+Dialogue: 0,0:19:24.91,0:19:26.26,Default,Yuke,0000,0000,0000,,It's just about winter now.
+Dialogue: 0,0:19:26.68,0:19:29.51,Default,Jamie,0000,0000,0000,,You put in a good word for me, didn't you?
+Dialogue: 0,0:19:29.51,0:19:32.64,Default,Jamie,0000,0000,0000,,So that I wouldn't be exiled.
+Dialogue: 0,0:19:32.64,0:19:34.42,Default,Yuke,0000,0000,0000,,Well, yeah...
+Dialogue: 0,0:19:34.42,0:19:37.28,Default,Yuke,0000,0000,0000,,But it was the guild and the \Nkingdom that made the decision.
+Dialogue: 0,0:19:37.57,0:19:40.67,Default,Jamie,0000,0000,0000,,Yeah. Also, I'm sorry.
+Dialogue: 0,0:19:40.67,0:19:43.53,Default,Jamie,0000,0000,0000,,Clover shouldn't have been punished.
+Dialogue: 0,0:19:43.87,0:19:46.53,Default,Yuke,0000,0000,0000,,How many times do you have \Nto apologize for that?
+Dialogue: 0,0:19:46.83,0:19:48.04,Default,Jamie,0000,0000,0000,,I mean...
+Dialogue: 0,0:19:48.44,0:19:50.04,Default,Jamie,0000,0000,0000,,As many times as it takes!
+Dialogue: 0,0:19:50.40,0:19:53.67,Default,Yuke,0000,0000,0000,,I know a lot happened, but you \Ncan stop worrying about it.
+Dialogue: 0,0:19:55.44,0:19:57.64,Default,Jamie,0000,0000,0000,,Ugh, this seriously sucks!
+Dialogue: 0,0:19:57.64,0:20:01.30,Default,Jamie,0000,0000,0000,,I hate myself for taking advantage \Nof your kindness for so long!
+Dialogue: 0,0:20:01.78,0:20:03.53,Default,Jamie,0000,0000,0000,,And for staying in that party,
+Dialogue: 0,0:20:03.53,0:20:05.76,Default,Jamie,0000,0000,0000,,and for laughing at you...
+Dialogue: 0,0:20:06.20,0:20:08.17,Default,Jamie,0000,0000,0000,,I honestly disgust myself!
+Dialogue: 0,0:20:08.17,0:20:09.04,Default,Yuke,0000,0000,0000,,Jamie...
+Dialogue: 0,0:20:09.04,0:20:11.52,Default,Jamie,0000,0000,0000,,And I hate that womanizing part of you, too.
+Dialogue: 0,0:20:11.52,0:20:13.79,Default,Yuke,0000,0000,0000,,Th-That's not what I'm trying to do!
+Dialogue: 0,0:20:13.79,0:20:15.82,Default,Jamie,0000,0000,0000,,And I hate myself for being so easy.
+Dialogue: 0,0:20:16.78,0:20:19.03,Default,Jamie,0000,0000,0000,,Do you think I can change?
+Dialogue: 0,0:20:19.03,0:20:21.26,Default,Yuke,0000,0000,0000,,You've changed more than enough already.
+Dialogue: 0,0:20:21.77,0:20:24.94,Default,Yuke,0000,0000,0000,,I mean, you're talking to me right \Nnow like it's totally normal.
+Dialogue: 0,0:20:27.11,0:20:30.57,Default,Yuke,0000,0000,0000,,Maybe I should've tried \Nto communicate better.
+Dialogue: 0,0:20:31.52,0:20:35.03,Default,Yuke,0000,0000,0000,,If I could've made the effort to \Nget you guys to understand me,
+Dialogue: 0,0:20:35.90,0:20:38.04,Default,Yuke,0000,0000,0000,,maybe this would've ended differently.
+Dialogue: 0,0:20:39.44,0:20:41.20,Default,Jamie,0000,0000,0000,,It's not your fault.
+Dialogue: 0,0:20:41.20,0:20:43.82,Default,Jamie,0000,0000,0000,,Simon and the rest of us \Nare the ones to blame.
+Dialogue: 0,0:20:43.82,0:20:45.61,Default,Yuke,0000,0000,0000,,Are you trying to console me?
+Dialogue: 0,0:20:47.80,0:20:50.59,Default,Yuke,0000,0000,0000,,Well, ready to head home?
+Dialogue: 0,0:20:50.59,0:20:52.06,Default,Yuke,0000,0000,0000,,Your brother's waiting, right?
+Dialogue: 0,0:20:52.06,0:20:53.42,Default,Jamie,0000,0000,0000,,Yeah, he is.
+Dialogue: 0,0:20:57.91,0:21:00.51,Default,Jamie,0000,0000,0000,,Thank you, Yuke. I mean it.
+Dialogue: 0,0:21:04.64,0:21:07.12,Default,Yuke,0000,0000,0000,,Well, guess I'll go home, too.
+Dialogue: 0,0:21:07.12,0:21:08.86,Default,Yuke,0000,0000,0000,,They're all waiting for me.
+Dialogue: 0,0:21:10.56,0:21:12.46,Default,Marina,0000,0000,0000,,Welcome home, Yuke!
+Dialogue: 0,0:21:12.46,0:21:13.36,Default,Silk,0000,0000,0000,,Welcome home.
+Dialogue: 0,0:21:13.36,0:21:15.08,Default,Nene,0000,0000,0000,,We've been waiting for you!
+Dialogue: 0,0:22:45.09,0:22:50.09,sign_generic,Title,0000,0000,0000,,{\b1\c&H2B19DC&\bord1.5\3c&HF5F5F5&\pos(320,141)\fs25}A Six-Leaf Clover
+Dialogue: 0,0:22:45.81,0:22:48.25,italics,Camerat,0000,0000,0000,,Next time, "A Six-Leaf Clover."
+
+ 
